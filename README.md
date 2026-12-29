@@ -52,7 +52,7 @@ Prácticamente todo lo que hago (o haré, si llego) será desde 0, usando el mí
 La principal idea es que todos mis proyectos estén escritos y migrados a **Jaén**, un lenguaje de programación compilado que **yo solo** he diseñado y hecho, desde el lexer hasta la última instrucción en ensamblador. La razón principal de haber hecho esto es porque puedo y punto, la secundaria porque quiero entender en profundidad cómo funcionan los lenguajes de programación, entender el proceso de ejecución y manejarlo a mi total antojo. No hay que buscar innovaciones en la teoría de lenguajes de programación en Jaén (puede haber alguna, búscala si tienes gónadas), es simplemente un lenguaje hecho por y para mí (hay easter eggs ;) ).
 
 <p align="center">
-  **[Literalmente yo](https://youtu.be/bUQJlCmd9oY?si=3yE6tqtsGo4Uny9u)**
+  [Literalmente yo](https://youtu.be/bUQJlCmd9oY?si=3yE6tqtsGo4Uny9u)
 </p>
 
 
@@ -75,7 +75,7 @@ La mayoría de la complejidad en cualquier área del conocimiento de hoy en día
 > — Terry A. Davis
 
 <p align="center">
-  **[Nunca comercial, white girl music](https://www.youtube.com/watch?v=bF6mM96pj6Y)**
+  [Nunca comercial, white girl music](https://www.youtube.com/watch?v=bF6mM96pj6Y)
 </p>
 
 ---
@@ -95,7 +95,7 @@ Yo sigo su ejemplo. Hoy en día, la IA puede producir casi cualquier cosa en té
 </div>
 
 <p align="center">
-  **[Sé lo que hicisteis, el código no es vuestro, perros](https://www.youtube.com/watch?v=7Vn3UKk5Ykg)**
+  [Sé lo que hicisteis, el código no es vuestro, perros](https://www.youtube.com/watch?v=7Vn3UKk5Ykg)
 </p>
 
 ---
@@ -115,7 +115,7 @@ Evidentemente para mí esto es arte en su estado más puro, y creo que en las pr
 </div>
 
 <p align="center">
-  **[.... rojo, Karl Marx, 1:09](https://www.youtube.com/watch?v=bF6mM96pj6Y)**
+  [.... rojo, Karl Marx, 1:09](https://www.youtube.com/watch?v=iyZvHYFCK4E)
 </p>
 
 ---
@@ -132,7 +132,7 @@ Cuando haces Ctrl+V de tu código a una IA, le das mucho más que código. Le ab
 
 Que yo lo haga todo solo no va a cambiar nada, y lo sé, no soy un idealista, pero conmigo que no cuenten. Si saben cómo me pongo pa’ que me han invitao’. 
 
-[No puede ser](https://youtu.be/4ee7BU2RFXo?si=3ReG813JBeVzO8iD) 1:24
+[No puede ser, 1:24](https://youtu.be/4ee7BU2RFXo?si=3ReG813JBeVzO8iD)
 
 > *Los hombres se han convertido en herramientas de sus herramientas.*<br>
 > — Henry David Thoreau, *Walden*
@@ -168,7 +168,7 @@ for (int i = 0; i < bs_larper.get_socialMediaNum(); i++)
 ```
 Llegados a este punto del perfil, el lector aventajado se habrá dado cuenta de lo siguiente: “Me da igual si mis proyectos valen algo, y me da igual si alguien los usa”. La demostración queda como ejercicio para el lector menos aventajado.
 
-[Tu no eres programmer, tu lo que eres es larper](https://youtu.be/iITy9sINkHQ?si=JehJSzh6PNQZwHjE) 1:00
+[Tu no eres programmer, tu lo que eres es larper, 1:00](https://youtu.be/iITy9sINkHQ?si=JehJSzh6PNQZwHjE)
 
 > *Lo que no puedo crear, no lo entiendo.*<br>
 > — Richard Feynman
@@ -213,7 +213,6 @@ El niche este también sabía pila, pero vaya payo reventao’ mi colega.
 <img src="assets/footer.gif" width="250"/>
 
 *Wubba lubba dub dub.*
-
-</div>
 [\0](https://www.youtube.com/watch?v=h-J8zCpcGwQ)
+</div>
 
